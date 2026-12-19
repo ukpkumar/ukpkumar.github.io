@@ -1,0 +1,16 @@
+title: Prasanth's Blog
+description: Notes on Microsoft 365, Copilot and Azure DevOps
+url: "https://ukpkumar.github.io"
+baseurl: ""
+theme: minima
+timezone: Asia/Dubai
+markdown: kramdown
+kramdown:
+  input: GFM
+github_username: ukpkumar
+minima:
+  social_links:
+    github: ukpkumar
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
